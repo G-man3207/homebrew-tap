@@ -1,6 +1,6 @@
 cask "hemoglobin" do
-  version "0.6.6"
-  sha256 "e68e2e520446a2cf69db5b3f54b7e00dc8955ccbc83bd7053313fc56ce61e21e"
+  version "0.6.7"
+  sha256 "86d13065b12fd76a7fc51cec21faa91034110261b3c0ed37ce5bb0ac4915bf25"
 
   url "https://github.com/G-man3207/Hemoglobin/releases/download/v#{version}/Hemoglobin-macos-arm64.zip"
   name "Hemoglobin"
